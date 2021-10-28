@@ -1,0 +1,33 @@
+{
+  "name": "riskgraph",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Fastify backend and Next.js UI for scoring payment events across accounts that share cards, devices, IP subnets, or email domains.",
+  "scripts": {
+    "dev:server": "tsc -p tsconfig.server.json && node dist/src/server/index.js",
+    "dev:web": "next dev -p 3000",
+    "build:server": "tsc -p tsconfig.server.json",
+    "build:web": "next build",
+    "build": "npm run build:server && npm run build:web",
+    "start": "node dist/src/server/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && uvu dist-test/tests"
+  },
+  "dependencies": {
+    "fastify": "3.22.1",
+    "ws": "7.5.5",
+    "next": "11.1.2",
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "sql.js": "1.6.2",
+    "clsx": "1.1.1"
+  },
+  "devDependencies": {
+    "typescript": "4.4.4",
+    "@types/node": "16.11.4",
+    "@types/ws": "7.4.7",
+    "@types/react": "17.0.31",
+    "@types/react-dom": "17.0.10",
+    "uvu": "0.5.2"
+  }
+}
