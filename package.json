@@ -10,6 +10,7 @@
     "build:web": "next build",
     "build": "npm run build:server && npm run build:web",
     "start": "node dist/src/server/index.js",
+    "seed": "tsc -p tsconfig.server.json && node dist/scripts/seed-rings.js",
     "typecheck": "tsc --noEmit",
     "test": "tsc -p tsconfig.test.json && uvu dist-test/tests"
   },
