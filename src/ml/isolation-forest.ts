@@ -134,9 +134,9 @@ export class IsolationForest {
   private trainedAtMs: number;
 
   constructor(options: { numTrees?: number; sampleSize?: number; seed?: number } = {}) {
-    this.numTrees = options.numTrees || 64;
-    this.sampleSize = options.sampleSize || 128;
-    this.seed = options.seed || 20211028;
+    this.numTrees = options.numTrees ?? 64;
+    this.sampleSize = options.sampleSize ?? 128;
+    this.seed = options.seed ?? 20211028;
     this.trees = [];
     this.trainedOnCount = 0;
     this.trainedAtMs = 0;

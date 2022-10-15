@@ -38,10 +38,10 @@ export class UnionFind {
     if (rootA === rootB) {
       return rootA;
     }
-    const rankA = this.rank.get(rootA) || 0;
-    const rankB = this.rank.get(rootB) || 0;
-    const sizeA = this.size.get(rootA) || 1;
-    const sizeB = this.size.get(rootB) || 1;
+    const rankA = this.rank.get(rootA) ?? 0;
+    const rankB = this.rank.get(rootB) ?? 0;
+    const sizeA = this.size.get(rootA) ?? 1;
+    const sizeB = this.size.get(rootB) ?? 1;
 
     if (rankA < rankB) {
       this.parent.set(rootA, rootB);
@@ -65,7 +65,7 @@ export class UnionFind {
 
   componentSize(item: string): number {
     const root = this.find(item);
-    return this.size.get(root) || 1;
+    return this.size.get(root) ?? 1;
   }
 
   extractComponents(minSize = 1): string[][] {

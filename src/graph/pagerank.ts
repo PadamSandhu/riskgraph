@@ -6,8 +6,8 @@ export function computePersonalizedPageRank(
   options: PageRankOptions = {}
 ): PageRankResult {
   const alpha = typeof options.alpha === 'number' ? Math.min(0.95, Math.max(0.05, options.alpha)) : 0.2;
-  const maxIterations = options.maxIterations || 80;
-  const tolerance = options.tolerance || 1e-7;
+  const maxIterations = options.maxIterations ?? 80;
+  const tolerance = options.tolerance ?? 1e-7;
   const nowMs = typeof options.nowMs === 'number' ? options.nowMs : Date.now();
 
   const nodes = graph.getAllNodes();

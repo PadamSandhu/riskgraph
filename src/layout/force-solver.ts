@@ -46,10 +46,10 @@ export function solveForceLayout(
   inputEdges: EntityEdge[],
   options: LayoutOptions = {}
 ): ForceLayoutResult {
-  const width = options.width || 720;
-  const height = options.height || 440;
-  const iterations = options.iterations || 120;
-  const padding = options.padding || 38;
+  const width = options.width ?? 720;
+  const height = options.height ?? 440;
+  const iterations = options.iterations ?? 120;
+  const padding = options.padding ?? 38;
 
   if (inputNodes.length === 0) {
     return {
