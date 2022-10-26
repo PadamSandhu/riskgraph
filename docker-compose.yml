@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+  riskgraph-api:
+    build: .
+    ports:
+      - "4100:4100"
+    environment:
+      - PORT=4100
+      - HOST=0.0.0.0
+      - RISKGRAPH_DB_PATH=/data/riskgraph.db
+    volumes:
+      - riskgraph_data:/data
+
+  riskgraph-web:
+    build: .
+    command: ["npx", "next", "start", "-p", "3000"]
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_RISKGRAPH_API_URL=http://riskgraph-api:4100
+    depends_on:
+      - riskgraph-api
+
+volumes:
+  riskgraph_data:
