@@ -231,11 +231,11 @@ export const ENTITY_TYPES: EntityType[] = [
 ];
 
 export const ENTITY_COLORS: Record<EntityType, string> = {
-  account: '#38bdf8',
-  card_hash: '#f59e0b',
-  device_fp: '#f43f5e',
-  ip_subnet: '#a78bfa',
-  email_domain: '#34d399'
+  account: '#2563eb',
+  card_hash: '#d97706',
+  device_fp: '#e11d48',
+  ip_subnet: '#7c3aed',
+  email_domain: '#059669'
 };
 
 export const RISK_THRESHOLDS = {

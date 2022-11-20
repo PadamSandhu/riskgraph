@@ -60,7 +60,7 @@ export const LiveAlertTicker: React.FC<LiveAlertTickerProps> = ({
               gap: 8,
               marginBottom: 14,
               paddingBottom: 12,
-              borderBottom: '1px solid #1d2a40'
+              borderBottom: '1px solid #e2e8f0'
             }}
           >
             <input className="rg-input" aria-label="Account ID" value={accountId} onChange={(e) => setAccountId(e.target.value)} placeholder="accountId" />
@@ -77,7 +77,7 @@ export const LiveAlertTicker: React.FC<LiveAlertTickerProps> = ({
 
         <div className="rg-ticker-list">
           {highRisk.length === 0 ? (
-            <div style={{ color: '#94a3b8', fontSize: 12.5 }}>No challenge or block alerts recorded yet.</div>
+            <div style={{ color: '#64748b', fontSize: 12.5 }}>No challenge or block alerts recorded yet.</div>
           ) : (
             highRisk.map((decision) => (
               <div key={decision.decisionId} className="rg-ticker-item">
@@ -86,9 +86,9 @@ export const LiveAlertTicker: React.FC<LiveAlertTickerProps> = ({
                     <span className={clsx('rg-badge', decision.action === 'block' ? 'rg-badge-block' : 'rg-badge-challenge')}>
                       {decision.action} {decision.score}
                     </span>
-                    <span className="rg-mono" style={{ fontSize: 12 }}>{decision.accountId}</span>
+                    <span className="rg-mono" style={{ fontSize: 12, fontWeight: 600 }}>{decision.accountId}</span>
                   </div>
-                  <div style={{ fontSize: 11, color: '#94a3b8', marginTop: 4 }}>
+                  <div style={{ fontSize: 11, color: '#475569', marginTop: 4 }}>
                     {decision.reasons[0] ? `${decision.reasons[0].code} (+${decision.reasons[0].points})` : 'RISK_ELEVATED'} · ${(decision.amountCents / 100).toFixed(2)}
                   </div>
                 </div>

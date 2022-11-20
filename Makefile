@@ -1,7 +1,7 @@
 .PHONY: install build test typecheck seed dev-server dev-web clean
 
 install:
-	npm install --no-package-lock
+	npm install
 
 build:
 	npm run build

@@ -3,7 +3,7 @@ FROM node:16-alpine
 WORKDIR /app
 
 COPY package.json tsconfig.json tsconfig.server.json next.config.js ./
-RUN npm install --no-package-lock
+RUN npm install
 
 COPY src ./src
 COPY scripts ./scripts

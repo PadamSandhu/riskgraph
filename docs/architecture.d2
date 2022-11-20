@@ -1,0 +1,31 @@
+direction: right
+
+ingest: Payment Event API
+
+signals: Shared Entity Signals {
+  card: Card Hash
+  device: Device FP
+  subnet: "/24 Subnet"
+}
+
+graph: Decayed Entity Graph
+
+sqlite: SQLite Store {
+  shape: cylinder
+}
+
+scoring: Risk Scoring {
+  direction: down
+  uf: Union-Find Rings
+  model: "PageRank & Isolation Forest"
+  uf -> model: ring features
+}
+
+ws: "WS /ws/alerts"
+
+ingest -> signals: extract
+signals -> graph: weighted
+graph -> sqlite: persist
+graph -> scoring.uf: cluster
+graph -> scoring.model: seeds
+scoring.model -> ws: alerts

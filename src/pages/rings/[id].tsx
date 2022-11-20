@@ -100,7 +100,7 @@ export default function RingDetailPage({
               </div>
               <div className="rg-kpi-card">
                 <div className="rg-kpi-label">Severity</div>
-                <div className="rg-kpi-value" style={{ color: '#fda4af' }}>
+                <div className="rg-kpi-value" style={{ color: '#be123c' }}>
                   {subgraph.ring.severityScore}/100
                 </div>
               </div>
@@ -124,7 +124,7 @@ export default function RingDetailPage({
               <div className="rg-panel">
                 <div className="rg-panel-header">
                   <span className="rg-panel-title">Subgraph Force Layout</span>
-                  <span className="rg-mono" style={{ fontSize: 12, color: '#94a3b8' }}>
+                  <span className="rg-mono" style={{ fontSize: 12, color: '#475569' }}>
                     {subgraph.nodes.length} nodes · {subgraph.edges.length} edges
                   </span>
                 </div>
@@ -145,7 +145,7 @@ export default function RingDetailPage({
                 </div>
                 <div className="rg-panel-body">
                   {subgraph.ring.motifs.length === 0 ? (
-                    <div style={{ color: '#94a3b8', fontSize: 13 }}>
+                    <div style={{ color: '#64748b', fontSize: 13 }}>
                       No secondary motifs flagged in this cluster.
                     </div>
                   ) : (
@@ -154,9 +154,9 @@ export default function RingDetailPage({
                         key={`${motif.type}_${idx}`}
                         style={{
                           padding: '10px 12px',
-                          borderRadius: 6,
-                          border: '1px solid #1d2a40',
-                          background: '#0a111d',
+                          borderRadius: 5,
+                          border: '1px solid #e2e8f0',
+                          background: '#f8fafc',
                           marginBottom: 10
                         }}
                       >

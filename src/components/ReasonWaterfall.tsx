@@ -38,7 +38,7 @@ export const ReasonWaterfall: React.FC<ReasonWaterfallProps> = ({
 
       <div className="rg-panel-body">
         {reasons.length === 0 ? (
-          <div style={{ color: '#94a3b8', fontSize: 13 }}>
+          <div style={{ color: '#64748b', fontSize: 13 }}>
             No elevated risk drivers triggered. Baseline score 0/100.
           </div>
         ) : (
@@ -51,10 +51,10 @@ export const ReasonWaterfall: React.FC<ReasonWaterfallProps> = ({
               return (
                 <div key={reason.code} className="rg-waterfall-row">
                   <div>
-                    <div className="rg-mono" style={{ fontSize: 11.5, fontWeight: 700 }}>
+                    <div className="rg-mono" style={{ fontSize: 11.5, fontWeight: 700, color: '#0f172a' }}>
                       {reason.code}
                     </div>
-                    <div style={{ fontSize: 11, color: '#94a3b8' }}>{reason.detail}</div>
+                    <div style={{ fontSize: 11, color: '#475569' }}>{reason.detail}</div>
                   </div>
                   <div className="rg-waterfall-track">
                     <div
@@ -67,7 +67,7 @@ export const ReasonWaterfall: React.FC<ReasonWaterfallProps> = ({
                   </div>
                   <div
                     className="rg-mono"
-                    style={{ textAlign: 'right', fontWeight: 700, color: '#fda4af' }}
+                    style={{ textAlign: 'right', fontWeight: 700, color: '#be123c' }}
                   >
                     +{reason.points}
                   </div>
@@ -88,10 +88,10 @@ export const ReasonWaterfall: React.FC<ReasonWaterfallProps> = ({
                     width: `${Math.min(100, score)}%`,
                     background:
                       action === 'block'
-                        ? '#f43f5e'
+                        ? '#e11d48'
                         : action === 'challenge'
-                        ? '#f59e0b'
-                        : '#34d399'
+                        ? '#d97706'
+                        : '#059669'
                   }}
                 />
               </div>

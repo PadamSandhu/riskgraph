@@ -18,7 +18,7 @@ export const RingSummaryTable: React.FC<RingSummaryTableProps> = ({
     <div className="rg-panel">
       <div className="rg-panel-header">
         <span className="rg-panel-title">Sybil Ring Triage Queue</span>
-        <span className="rg-mono" style={{ fontSize: 12, color: '#94a3b8' }}>
+        <span className="rg-mono" style={{ fontSize: 12, color: '#475569' }}>
           {rings.length} cluster(s)
         </span>
       </div>
@@ -42,7 +42,7 @@ export const RingSummaryTable: React.FC<RingSummaryTableProps> = ({
           <tbody>
             {rings.length === 0 ? (
               <tr>
-                <td colSpan={10} style={{ textAlign: 'center', color: '#94a3b8', padding: 18 }}>
+                <td colSpan={10} style={{ textAlign: 'center', color: '#64748b', padding: 18 }}>
                   No multi-entity Sybil rings detected.
                 </td>
               </tr>
@@ -53,7 +53,7 @@ export const RingSummaryTable: React.FC<RingSummaryTableProps> = ({
                   <tr
                     key={ring.ringId}
                     style={{
-                      background: isSelected ? 'rgba(56, 189, 248, 0.08)' : undefined
+                      background: isSelected ? '#eff6ff' : undefined
                     }}
                   >
                     <td className="rg-mono">{ring.ringId}</td>

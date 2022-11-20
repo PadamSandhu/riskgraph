@@ -130,9 +130,9 @@ export default function StudioPage({
         <section className="rg-kpi-grid">
           <div className="rg-kpi-card"><div className="rg-kpi-label">Graph Entities</div><div className="rg-kpi-value">{stats ? stats.nodeCount : 0}</div></div>
           <div className="rg-kpi-card"><div className="rg-kpi-label">Decayed Edges</div><div className="rg-kpi-value">{stats ? stats.edgeCount : 0}</div></div>
-          <div className="rg-kpi-card"><div className="rg-kpi-label">Sybil Rings</div><div className="rg-kpi-value" style={{ color: '#fda4af' }}>{stats ? stats.ringCount : rings.length}</div></div>
-          <div className="rg-kpi-card"><div className="rg-kpi-label">Fraud Seeds (PPR)</div><div className="rg-kpi-value" style={{ color: '#fcd34d' }}>{stats ? stats.fraudSeedCount : 0}</div></div>
-          <div className="rg-kpi-card"><div className="rg-kpi-label">Blocked Decisions</div><div className="rg-kpi-value" style={{ color: '#f43f5e' }}>{blockCount}</div></div>
+          <div className="rg-kpi-card"><div className="rg-kpi-label">Sybil Rings</div><div className="rg-kpi-value" style={{ color: '#be123c' }}>{stats ? stats.ringCount : rings.length}</div></div>
+          <div className="rg-kpi-card"><div className="rg-kpi-label">Fraud Seeds (PPR)</div><div className="rg-kpi-value" style={{ color: '#b45309' }}>{stats ? stats.fraudSeedCount : 0}</div></div>
+          <div className="rg-kpi-card"><div className="rg-kpi-label">Blocked Decisions</div><div className="rg-kpi-value" style={{ color: '#e11d48' }}>{blockCount}</div></div>
         </section>
 
         <section className="rg-studio-grid">
@@ -166,7 +166,7 @@ export default function StudioPage({
         <section className="rg-panel">
           <div className="rg-panel-header">
             <span className="rg-panel-title">Recent Scored Events</span>
-            <span className="rg-mono" style={{ fontSize: 12, color: '#94a3b8' }}>{decisions.length} decision(s)</span>
+            <span className="rg-mono" style={{ fontSize: 12, color: '#475569' }}>{decisions.length} decision(s)</span>
           </div>
           <div style={{ overflowX: 'auto' }}>
             <table className="rg-table">

@@ -23,7 +23,7 @@ export const ForceGraphSvg: React.FC<ForceGraphSvgProps> = ({
 
   if (nodes.length === 0) {
     return (
-      <div className="rg-graph-box" style={{ padding: 28, textAlign: 'center', color: '#94a3b8' }}>
+      <div className="rg-graph-box" style={{ padding: 28, textAlign: 'center', color: '#64748b' }}>
         No graph entities available for rendering.
       </div>
     );
@@ -37,12 +37,12 @@ export const ForceGraphSvg: React.FC<ForceGraphSvgProps> = ({
         height={height}
         role="img"
         aria-label="Entity Risk Force-Directed Graph"
-        style={{ display: 'block', background: '#06090f' }}
+        style={{ display: 'block', background: '#f8fafc' }}
       >
         <defs>
           <radialGradient id="pprHeatGlow" cx="50%" cy="50%" r="50%">
-            <stop offset="0%" stopColor="#f43f5e" stopOpacity="0.65" />
-            <stop offset="100%" stopColor="#f43f5e" stopOpacity="0" />
+            <stop offset="0%" stopColor="#e11d48" stopOpacity="0.32" />
+            <stop offset="100%" stopColor="#e11d48" stopOpacity="0" />
           </radialGradient>
         </defs>
 
@@ -58,8 +58,8 @@ export const ForceGraphSvg: React.FC<ForceGraphSvgProps> = ({
               y1={item.sourceY}
               x2={item.targetX}
               y2={item.targetY}
-              stroke={isHighlighted ? '#38bdf8' : '#263650'}
-              strokeOpacity={isHighlighted ? 0.95 : 0.65}
+              stroke={isHighlighted ? '#2563eb' : '#cbd5e1'}
+              strokeOpacity={isHighlighted ? 0.95 : 0.9}
               strokeWidth={strokeWidth}
             />
           );
@@ -67,7 +67,7 @@ export const ForceGraphSvg: React.FC<ForceGraphSvgProps> = ({
 
         {layout.nodes.map((item) => {
           const { node, x, y } = item;
-          const color = ENTITY_COLORS[node.type] || '#94a3b8';
+          const color = ENTITY_COLORS[node.type] || '#64748b';
           const isSelected = node.id === selectedNodeId;
           const isFraud = node.label === 'fraud';
           const isLegit = node.label === 'legit';
@@ -97,8 +97,8 @@ export const ForceGraphSvg: React.FC<ForceGraphSvgProps> = ({
                 <circle
                   r={radius + 4}
                   fill="none"
-                  stroke="#f43f5e"
-                  strokeWidth={2}
+                  stroke="#e11d48"
+                  strokeWidth={2.2}
                   strokeDasharray="3 2"
                 />
               )}
@@ -106,22 +106,23 @@ export const ForceGraphSvg: React.FC<ForceGraphSvgProps> = ({
                 <circle
                   r={radius + 4}
                   fill="none"
-                  stroke="#34d399"
+                  stroke="#059669"
                   strokeWidth={1.8}
                 />
               )}
               <circle
                 r={radius}
                 fill={color}
-                stroke={isSelected ? '#ffffff' : '#06090f'}
-                strokeWidth={isSelected ? 2.5 : 1.5}
+                stroke={isSelected ? '#0f172a' : '#ffffff'}
+                strokeWidth={isSelected ? 2.5 : 1.8}
               />
               <text
                 x={0}
                 y={radius + 12}
                 textAnchor="middle"
-                fill="#cbd5e1"
+                fill="#0f172a"
                 fontSize="10"
+                fontWeight="500"
                 fontFamily="ui-monospace, Menlo, monospace"
               >
                 {node.value.length > 18 ? `${node.value.slice(0, 15)}...` : node.value}
@@ -144,7 +145,7 @@ export const ForceGraphSvg: React.FC<ForceGraphSvgProps> = ({
         <span className="rg-legend-item">
           <span
             className="rg-legend-dot"
-            style={{ backgroundColor: '#f43f5e', boxShadow: '0 0 8px #f43f5e' }}
+            style={{ backgroundColor: '#e11d48', boxShadow: '0 0 0 2px #ffe4e6' }}
           />
           <span>PPR Heat Halo / Fraud Seed</span>
         </span>

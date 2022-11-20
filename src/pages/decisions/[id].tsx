@@ -117,7 +117,7 @@ export default function DecisionDetailPage({
               </div>
               <div className="rg-kpi-card">
                 <div className="rg-kpi-label">Composite Score</div>
-                <div className="rg-kpi-value" style={{ color: '#fda4af' }}>
+                <div className="rg-kpi-value" style={{ color: '#be123c' }}>
                   {decision.score}/100
                 </div>
               </div>
