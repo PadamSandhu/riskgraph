@@ -15,6 +15,23 @@ Start the Next.js interface in a second terminal:
 npm run dev:web
 ```
 
+## HTTP Routes
+
+- `GET /api/health`
+- `POST /api/v1/events/score`
+- `POST /api/v1/labels`
+- `GET /api/v1/rings` / `GET /api/v1/rings/:id/subgraph`
+- `GET /api/v1/decisions` / `GET /api/v1/decisions/:id`
+- `POST /api/v1/model/retrain`
+- `WS /ws/alerts`
+
+## Tests
+
+```bash
+npm run typecheck
+npm test
+```
+
 ## License
 
 MIT
